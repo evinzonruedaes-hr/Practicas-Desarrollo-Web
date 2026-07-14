@@ -1,0 +1,146 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+}
+
+.contenedor{
+    width: 100%;
+    padding: 20px;
+
+}
+
+.login{
+    max-width: 400px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.15);
+
+}
+
+.login h1{
+    text-align: center;
+    color: #1b4f72;
+    margin-bottom: 10px;
+
+}
+
+.login p{
+    text-align: center;
+    margin-bottom: 25px;
+    color: #666;
+
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+
+}
+
+label{
+
+    margin-bottom: 5px;
+    margin-top: 12px;
+    font-weight: bold;
+
+}
+
+input{
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+
+}
+
+input:focus{
+    outline: none;
+    border-color: #1b4f72;
+
+}
+
+button{
+    margin-top: 25px;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    background: #1b4f72;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+
+}
+
+button:hover{
+    background: #154360;
+
+}
+
+.login > a{
+    display: block;
+    text-align: center;
+    margin-top: 18px;
+    color: #1b4f72;
+    text-decoration: none;
+
+}
+
+.login > a:hover{
+    text-decoration: underline;
+
+}
+
+.registro{
+    margin-top: 20px;
+
+}
+
+.registro a{
+    color: #1b4f72;
+    text-decoration: none;
+    font-weight: bold;
+
+}
+
+.registro a:hover{
+    text-decoration: underline;
+
+}
+
+button:hover{
+    background-color:#0f172A;
+}
+
+input:required:valid{
+    border-color: #10b981;
+}
+
+input:invalid:not(:placeholder-shown){
+    border-color: red;
+}
+
+
+@media (max-width:480px){
+
+    .login{
+        padding: 25px;
+    }
+
+    .login h1{
+        font-size: 28px;
+    }
+
+}
